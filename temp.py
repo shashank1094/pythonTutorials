@@ -1,7 +1,7 @@
-import os
+def gen(x):
+    for i in range(x):
+        yield i
 
-print(__file__)
-print(os.path.basename(__file__))
-print(os.path.dirname(__file__))
 
-print(chr(97))
+ten = gen(10)
+print(list(ten))

@@ -2,8 +2,9 @@
 import heapq
 
 # Create an empty heap
-h = []
+h = [3,1,5,6,7,8,9]
 heapq.heapify(h)
+print("Heap:", [i for i in h])
 # Add elements (multiplying by -1 to simulate Max Heap)
 heapq.heappush(h, 20)
 heapq.heappush(h, 30)
@@ -18,9 +19,11 @@ heapq.heappop(h)
 # Print heap after removal
 print("Heap after pop:", [i for i in h])
 
+
 def _heappush_max(heap, item):
     heap.append(item)
-    heapq._siftdown_max(heap, 0, len(heap)-1)
+    heapq._siftdown_max(heap, 0, len(heap) - 1)
+
 
 # Python3 program to demonstrate heapq (Max Heap)
 # Create an empty heap
@@ -39,4 +42,3 @@ print("Heap:", [i for i in h])
 heapq._heappop_max(h)
 # Print heap after removal
 print("Heap after pop:", [i for i in h])
-
